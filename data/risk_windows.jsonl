@@ -1,0 +1,4 @@
+{"window":"h1","cutoff":"2026-06-15","lookahead_days":7,"evidence_deadline":"2026-06-26"}
+{"window":"h2","cutoff":"2026-06-22","lookahead_days":7,"evidence_deadline":"2026-07-03"}
+{"window":"h3","cutoff":"2026-06-29","lookahead_days":7,"evidence_deadline":"2026-07-10"}
+{"window":"current","cutoff":"2026-07-13","lookahead_days":7,"evidence_deadline":"2026-07-24"}

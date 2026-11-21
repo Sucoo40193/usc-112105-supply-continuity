@@ -1,0 +1,81 @@
+{
+  "authorizations": [
+    "authorization",
+    "household",
+    "item",
+    "start",
+    "stop",
+    "carry_days",
+    "pause_start",
+    "pause_stop",
+    "contact",
+    "preferred"
+  ],
+  "movements": [
+    "movement",
+    "authorization",
+    "approved_code",
+    "pharmacy",
+    "kind",
+    "happened_on",
+    "received_on",
+    "days",
+    "target"
+  ],
+  "outside": [
+    "receipt",
+    "authorization",
+    "item",
+    "start",
+    "stop",
+    "seen_on",
+    "state"
+  ],
+  "observability": [
+    "record",
+    "scope",
+    "start",
+    "stop",
+    "available"
+  ],
+  "codes": [
+    "code",
+    "item",
+    "from_on",
+    "until_on"
+  ],
+  "contact_changes": [
+    "change",
+    "household",
+    "effective",
+    "received",
+    "permitted"
+  ],
+  "slots": [
+    "week",
+    "pharmacy",
+    "item",
+    "slots"
+  ],
+  "supplier_followups": [
+    "check",
+    "week",
+    "authorization",
+    "outcome",
+    "confirmed_on"
+  ],
+  "risk_windows": [
+    "window",
+    "cutoff",
+    "lookahead_days",
+    "evidence_deadline"
+  ],
+  "prior_reservations": [
+    "reservation",
+    "week",
+    "authorization",
+    "pharmacy",
+    "state",
+    "movement"
+  ]
+}

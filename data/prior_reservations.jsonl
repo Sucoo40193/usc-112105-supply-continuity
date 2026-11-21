@@ -1,0 +1,4 @@
+{"reservation":"r1","week":"2026-06-29","authorization":"a00","pharmacy":"east","state":"held","movement":null}
+{"reservation":"r2","week":"2026-06-29","authorization":"a04","pharmacy":"east","state":"collected","movement":"d4-30"}
+{"reservation":"r3","week":"2026-06-29","authorization":"a15","pharmacy":"west","state":"held","movement":null}
+{"reservation":"r4","week":"2026-06-29","authorization":"a10","pharmacy":"east","state":"released","movement":null}
