@@ -10,3 +10,21 @@
 python3 inspect_inputs.py
 python3 -m unittest discover -s tests -v
 ```
+
+## 供应工具
+
+[规则约定](docs/rules.md)登记工具执行的业务口径。从项目根目录：
+
+```sh
+python3 -m supply run                            # 执行本周运行并留存报告（runs/<week>.json）
+python3 -m supply list --week 2026-07-13         # 本周名单
+python3 -m supply gaps --week 2026-07-13         # 无人能供的缺口
+python3 -m supply queue --week 2026-07-13        # 待核对队列
+python3 -m supply adjustments --week 2026-07-13  # 既往保留的调整判断
+python3 -m supply evaluate                       # 风险规则在历史周的误报/漏报/未能评价
+python3 -m supply history                        # 前几周曾发出的安排
+python3 -m supply explain --authorization a03    # 单项授权台账解释
+```
+
+每次运行把报告写入 `runs/`（该目录不入库），每条记录携带支撑它的
+授权、来源记录编号与当时所知事实（`known_at`）。

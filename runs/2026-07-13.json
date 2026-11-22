@@ -1,0 +1,1948 @@
+{
+  "week": "2026-07-13",
+  "knowledge_cutoff": "2026-07-13",
+  "lookahead": {
+    "start": "2026-07-13",
+    "stop": "2026-07-20"
+  },
+  "reservations": [
+    {
+      "authorization": "a26",
+      "household": "h26",
+      "item": "supply-A",
+      "gap_start": "2026-06-30",
+      "gap_days": 7,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d26-3",
+          "d26-12",
+          "d26-21",
+          "ext26"
+        ]
+      },
+      "pharmacy": "east",
+      "rank": 1
+    },
+    {
+      "authorization": "a33",
+      "household": "h33",
+      "item": "supply-A",
+      "gap_start": "2026-06-30",
+      "gap_days": 7,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d33-3",
+          "d33-12",
+          "d33-21",
+          "ext33"
+        ]
+      },
+      "pharmacy": "east",
+      "rank": 2
+    },
+    {
+      "authorization": "a19",
+      "household": "h19",
+      "item": "supply-A",
+      "gap_start": "2026-07-03",
+      "gap_days": 7,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d19-3",
+          "d19-12",
+          "d19-21"
+        ]
+      },
+      "pharmacy": "west",
+      "rank": 3
+    },
+    {
+      "authorization": "a06",
+      "household": "h06",
+      "item": "supply-A",
+      "gap_start": "2026-07-06",
+      "gap_days": 7,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d6-3",
+          "d6-12",
+          "d6-21",
+          "d6-30",
+          "ext6"
+        ]
+      },
+      "pharmacy": "east",
+      "rank": 4
+    },
+    {
+      "authorization": "a12",
+      "household": "h12",
+      "item": "supply-B",
+      "gap_start": "2026-07-06",
+      "gap_days": 7,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d12-3",
+          "d12-12",
+          "d12-21",
+          "ext12"
+        ]
+      },
+      "pharmacy": "east",
+      "rank": 5
+    },
+    {
+      "authorization": "a07",
+      "household": "h07",
+      "item": "supply-A",
+      "gap_start": "2026-07-07",
+      "gap_days": 7,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d7-3",
+          "d7-12",
+          "d7-30"
+        ]
+      },
+      "pharmacy": "west",
+      "rank": 6
+    },
+    {
+      "authorization": "a25",
+      "household": "h25",
+      "item": "supply-A",
+      "gap_start": "2026-07-07",
+      "gap_days": 7,
+      "scope": [
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d25-12",
+          "d25-21",
+          "d25-30"
+        ]
+      },
+      "pharmacy": "west",
+      "rank": 7
+    },
+    {
+      "authorization": "a34",
+      "household": "h34",
+      "item": "supply-A",
+      "gap_start": "2026-07-07",
+      "gap_days": 7,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d34-3",
+          "d34-12",
+          "d34-21",
+          "d34-30"
+        ]
+      },
+      "pharmacy": "east",
+      "rank": 8
+    },
+    {
+      "authorization": "a08",
+      "household": "h08",
+      "item": "supply-B",
+      "gap_start": "2026-07-08",
+      "gap_days": 7,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d8-3",
+          "d8-12",
+          "d8-21",
+          "d8-30",
+          "ext8"
+        ]
+      },
+      "pharmacy": "east",
+      "rank": 9
+    },
+    {
+      "authorization": "a16",
+      "household": "h16",
+      "item": "supply-B",
+      "gap_start": "2026-07-08",
+      "gap_days": 7,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d16-3",
+          "d16-21",
+          "d16-30"
+        ]
+      },
+      "pharmacy": "west",
+      "rank": 10
+    }
+  ],
+  "verification_queue": [],
+  "unservable_gaps": [
+    {
+      "authorization": "a17",
+      "household": "h17",
+      "item": "supply-A",
+      "gap_start": "2026-07-08",
+      "gap_days": 7,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d17-3",
+          "d17-12",
+          "d17-21",
+          "d17-30",
+          "ext17"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a24",
+      "household": "h24",
+      "item": "supply-B",
+      "gap_start": "2026-07-08",
+      "gap_days": 7,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d24-3",
+          "d24-12",
+          "d24-21",
+          "d24-30",
+          "ext24"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a35",
+      "household": "h35",
+      "item": "supply-A",
+      "gap_start": "2026-07-08",
+      "gap_days": 7,
+      "scope": [
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d35-3",
+          "d35-12",
+          "d35-30",
+          "ext35"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a00",
+      "household": "h00",
+      "item": "supply-B",
+      "gap_start": "2026-07-09",
+      "gap_days": 7,
+      "scope": [
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d0-3",
+          "d0-12",
+          "d0-30",
+          "ext0",
+          "change0"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a09",
+      "household": "h09",
+      "item": "supply-A",
+      "gap_start": "2026-07-09",
+      "gap_days": 7,
+      "scope": [
+        "east"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d9-3",
+          "d9-21",
+          "d9-30",
+          "ext9",
+          "change9"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a18",
+      "household": "h18",
+      "item": "supply-A",
+      "gap_start": "2026-07-09",
+      "gap_days": 7,
+      "scope": [
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d18-12",
+          "d18-21",
+          "d18-30",
+          "ext18",
+          "change18"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a27",
+      "household": "h27",
+      "item": "supply-A",
+      "gap_start": "2026-07-09",
+      "gap_days": 7,
+      "scope": [
+        "east"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d27-3",
+          "d27-12",
+          "d27-21",
+          "d27-30",
+          "ext27",
+          "change27"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a36",
+      "household": "h36",
+      "item": "supply-B",
+      "gap_start": "2026-07-09",
+      "gap_days": 7,
+      "scope": [
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d36-3",
+          "d36-12",
+          "d36-21",
+          "d36-30",
+          "ext36",
+          "change36"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a28",
+      "household": "h28",
+      "item": "supply-B",
+      "gap_start": "2026-07-10",
+      "gap_days": 7,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d28-3",
+          "d28-12",
+          "d28-30"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a37",
+      "household": "h37",
+      "item": "supply-A",
+      "gap_start": "2026-07-11",
+      "gap_days": 7,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d37-3",
+          "d37-21",
+          "d37-30"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a40",
+      "household": "h40",
+      "item": "supply-B",
+      "gap_start": "2026-07-11",
+      "gap_days": 7,
+      "scope": [
+        "east"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d40-3",
+          "d40-12",
+          "d40-21"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a05",
+      "household": "h05",
+      "item": "supply-A",
+      "gap_start": "2026-07-12",
+      "gap_days": 7,
+      "scope": [
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d5-3",
+          "d5-12",
+          "d5-21",
+          "ext5"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a21",
+      "household": "h21",
+      "item": "supply-A",
+      "gap_start": "2026-07-12",
+      "gap_days": 7,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d21-3",
+          "d21-12",
+          "d21-30",
+          "ext21"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a01",
+      "household": "h01",
+      "item": "supply-A",
+      "gap_start": "2026-07-13",
+      "gap_days": 7,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d1-3",
+          "d1-12",
+          "d1-21",
+          "d1-30"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a02",
+      "household": "h02",
+      "item": "supply-A",
+      "gap_start": "2026-07-13",
+      "gap_days": 7,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d2-3",
+          "d2-21",
+          "d2-30",
+          "ext2"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a03",
+      "household": "h03",
+      "item": "supply-A",
+      "gap_start": "2026-07-15",
+      "gap_days": 5,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d3-3",
+          "d3-12",
+          "d3-21",
+          "d3-30",
+          "ext3"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a11",
+      "household": "h11",
+      "item": "supply-A",
+      "gap_start": "2026-07-15",
+      "gap_days": 5,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d11-12",
+          "d11-21",
+          "d11-30",
+          "ext11"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a14",
+      "household": "h14",
+      "item": "supply-A",
+      "gap_start": "2026-07-15",
+      "gap_days": 5,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d14-3",
+          "d14-12",
+          "d14-30",
+          "ext14"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a30",
+      "household": "h30",
+      "item": "supply-A",
+      "gap_start": "2026-07-15",
+      "gap_days": 5,
+      "scope": [
+        "east"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d30-3",
+          "d30-21",
+          "d30-30",
+          "ext30"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a39",
+      "household": "h39",
+      "item": "supply-A",
+      "gap_start": "2026-07-15",
+      "gap_days": 5,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d39-12",
+          "d39-21",
+          "d39-30",
+          "ext39"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a20",
+      "household": "h20",
+      "item": "supply-B",
+      "gap_start": "2026-07-17",
+      "gap_days": 3,
+      "scope": [
+        "east"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d20-3",
+          "d20-12",
+          "d20-21",
+          "d20-30",
+          "ext20"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a29",
+      "household": "h29",
+      "item": "supply-A",
+      "gap_start": "2026-07-17",
+      "gap_days": 3,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d29-3",
+          "d29-12",
+          "d29-21",
+          "d29-30",
+          "ext29"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a38",
+      "household": "h38",
+      "item": "supply-A",
+      "gap_start": "2026-07-17",
+      "gap_days": 3,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d38-3",
+          "d38-12",
+          "d38-21",
+          "d38-30",
+          "ext38"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a15",
+      "household": "h15",
+      "item": "supply-A",
+      "gap_start": "2026-07-18",
+      "gap_days": 2,
+      "scope": [
+        "east"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d15-3",
+          "d15-12",
+          "d15-21",
+          "d15-30",
+          "j15",
+          "ext15",
+          "change15"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    },
+    {
+      "authorization": "a23",
+      "household": "h23",
+      "item": "supply-A",
+      "gap_start": "2026-07-19",
+      "gap_days": 1,
+      "scope": [
+        "east",
+        "west"
+      ],
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d23-3",
+          "d23-21",
+          "d23-30",
+          "ext23"
+        ]
+      },
+      "reason": "capacity_exhausted"
+    }
+  ],
+  "adjustments": [
+    {
+      "reservation": "r1",
+      "week": "2026-06-29",
+      "authorization": "a00",
+      "household": "h00",
+      "pharmacy": "east",
+      "state": "held",
+      "decision": "cancel",
+      "reason": "家庭联络范围已变为 ['west']，原安排药房 east 不再被允许，必须取消",
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "change0"
+        ]
+      }
+    },
+    {
+      "reservation": "r2",
+      "week": "2026-06-29",
+      "authorization": "a04",
+      "household": "h04",
+      "pharmacy": "east",
+      "state": "collected",
+      "decision": "recount_as_supply",
+      "reason": "已领用，只能作为实际供应重新计入",
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "d4-30"
+        ]
+      }
+    },
+    {
+      "reservation": "r3",
+      "week": "2026-06-29",
+      "authorization": "a15",
+      "household": "h15",
+      "pharmacy": "west",
+      "state": "held",
+      "decision": "cancel",
+      "reason": "家庭联络范围已变为 ['east']，原安排药房 west 不再被允许，必须取消",
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": [
+          "change15"
+        ]
+      }
+    },
+    {
+      "reservation": "r4",
+      "week": "2026-06-29",
+      "authorization": "a10",
+      "household": "h10",
+      "pharmacy": "east",
+      "state": "released",
+      "decision": "released",
+      "reason": "名额已释放，无需调整",
+      "evidence": {
+        "known_at": "2026-07-13",
+        "sources": []
+      }
+    }
+  ],
+  "evaluation": [
+    {
+      "window": "h1",
+      "cutoff": "2026-06-15",
+      "lookahead": {
+        "start": "2026-06-15",
+        "stop": "2026-06-22"
+      },
+      "evidence_deadline": "2026-06-26",
+      "knowledge_cutoff": "2026-06-15",
+      "groups": {
+        "east": {
+          "tp": 3,
+          "fp": 3,
+          "fn": 2,
+          "tn": 1,
+          "unevaluable": 9,
+          "review_alerts": 0
+        },
+        "all": {
+          "tp": 5,
+          "fp": 5,
+          "fn": 6,
+          "tn": 4,
+          "unevaluable": 18,
+          "review_alerts": 0
+        },
+        "west": {
+          "tp": 2,
+          "fp": 2,
+          "fn": 4,
+          "tn": 3,
+          "unevaluable": 9,
+          "review_alerts": 0
+        }
+      },
+      "excluded_followups": [],
+      "records": [
+        {
+          "authorization": "a00",
+          "service_group": "east",
+          "predicted": "interruption",
+          "outcome": null,
+          "category": "unevaluable",
+          "check": null
+        },
+        {
+          "authorization": "a01",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "fulfilled",
+          "category": "tn",
+          "check": "f-0-1"
+        },
+        {
+          "authorization": "a02",
+          "service_group": "east",
+          "predicted": "interruption",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-0-2"
+        },
+        {
+          "authorization": "a03",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "interruption",
+          "category": "fn",
+          "check": "f-0-3"
+        },
+        {
+          "authorization": "a04",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-0-4"
+        },
+        {
+          "authorization": "a05",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": null,
+          "category": null,
+          "check": null
+        },
+        {
+          "authorization": "a06",
+          "service_group": "east",
+          "predicted": "interruption",
+          "outcome": "fulfilled",
+          "category": "fp",
+          "check": "f-0-6"
+        },
+        {
+          "authorization": "a07",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-0-7"
+        },
+        {
+          "authorization": "a08",
+          "service_group": "east",
+          "predicted": "interruption",
+          "outcome": "fulfilled",
+          "category": "fp",
+          "check": "f-0-8"
+        },
+        {
+          "authorization": "a09",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-0-9"
+        },
+        {
+          "authorization": "a10",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": null,
+          "category": null,
+          "check": null
+        },
+        {
+          "authorization": "a11",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "fulfilled",
+          "category": "tn",
+          "check": "f-0-11"
+        },
+        {
+          "authorization": "a12",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "interruption",
+          "category": "fn",
+          "check": "f-0-12"
+        },
+        {
+          "authorization": "a13",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "fulfilled",
+          "category": "tn",
+          "check": "f-0-13"
+        },
+        {
+          "authorization": "a14",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-0-14"
+        },
+        {
+          "authorization": "a15",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": null,
+          "category": "unevaluable",
+          "check": null
+        },
+        {
+          "authorization": "a16",
+          "service_group": "east",
+          "predicted": "interruption",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-0-16"
+        },
+        {
+          "authorization": "a17",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": "interruption",
+          "category": "tp",
+          "check": "f-0-17"
+        },
+        {
+          "authorization": "a18",
+          "service_group": "east",
+          "predicted": "interruption",
+          "outcome": "fulfilled",
+          "category": "fp",
+          "check": "f-0-18"
+        },
+        {
+          "authorization": "a19",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-0-19"
+        },
+        {
+          "authorization": "a20",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": null,
+          "category": null,
+          "check": null
+        },
+        {
+          "authorization": "a21",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-0-21"
+        },
+        {
+          "authorization": "a22",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "interruption",
+          "category": "fn",
+          "check": "f-0-22"
+        },
+        {
+          "authorization": "a23",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": "fulfilled",
+          "category": "fp",
+          "check": "f-0-23"
+        },
+        {
+          "authorization": "a24",
+          "service_group": "east",
+          "predicted": "interruption",
+          "outcome": "interruption",
+          "category": "tp",
+          "check": "f-0-24"
+        },
+        {
+          "authorization": "a25",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": null,
+          "category": "unevaluable",
+          "check": null
+        },
+        {
+          "authorization": "a26",
+          "service_group": "east",
+          "predicted": "interruption",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-0-26"
+        },
+        {
+          "authorization": "a27",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": "interruption",
+          "category": "tp",
+          "check": "f-0-27"
+        },
+        {
+          "authorization": "a28",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-0-28"
+        },
+        {
+          "authorization": "a29",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "interruption",
+          "category": "fn",
+          "check": "f-0-29"
+        },
+        {
+          "authorization": "a30",
+          "service_group": "east",
+          "predicted": "interruption",
+          "outcome": null,
+          "category": "unevaluable",
+          "check": null
+        },
+        {
+          "authorization": "a31",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-0-31"
+        },
+        {
+          "authorization": "a32",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "fulfilled",
+          "category": "tn",
+          "check": "f-0-32"
+        },
+        {
+          "authorization": "a33",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-0-33"
+        },
+        {
+          "authorization": "a34",
+          "service_group": "east",
+          "predicted": "interruption",
+          "outcome": "interruption",
+          "category": "tp",
+          "check": "f-0-34"
+        },
+        {
+          "authorization": "a35",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": null,
+          "category": "unevaluable",
+          "check": null
+        },
+        {
+          "authorization": "a36",
+          "service_group": "east",
+          "predicted": "interruption",
+          "outcome": "interruption",
+          "category": "tp",
+          "check": "f-0-36"
+        },
+        {
+          "authorization": "a37",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": "fulfilled",
+          "category": "fp",
+          "check": "f-0-37"
+        },
+        {
+          "authorization": "a38",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-0-38"
+        },
+        {
+          "authorization": "a39",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "interruption",
+          "category": "fn",
+          "check": "f-0-39"
+        },
+        {
+          "authorization": "a40",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": null,
+          "category": null,
+          "check": null
+        },
+        {
+          "authorization": "a41",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "interruption",
+          "category": "fn",
+          "check": "f-0-41"
+        }
+      ]
+    },
+    {
+      "window": "h2",
+      "cutoff": "2026-06-22",
+      "lookahead": {
+        "start": "2026-06-22",
+        "stop": "2026-06-29"
+      },
+      "evidence_deadline": "2026-07-03",
+      "knowledge_cutoff": "2026-06-22",
+      "groups": {
+        "east": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 6,
+          "tn": 4,
+          "unevaluable": 6,
+          "review_alerts": 5
+        },
+        "all": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 9,
+          "tn": 10,
+          "unevaluable": 13,
+          "review_alerts": 9
+        },
+        "west": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 3,
+          "tn": 6,
+          "unevaluable": 7,
+          "review_alerts": 4
+        }
+      },
+      "excluded_followups": [],
+      "records": [
+        {
+          "authorization": "a00",
+          "service_group": "east",
+          "predicted": "interruption",
+          "outcome": "fulfilled",
+          "category": "fp",
+          "check": "f-1-0"
+        },
+        {
+          "authorization": "a01",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-1-1"
+        },
+        {
+          "authorization": "a02",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "interruption",
+          "category": "fn",
+          "check": "f-1-2"
+        },
+        {
+          "authorization": "a03",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "fulfilled",
+          "category": "tn",
+          "check": "f-1-3"
+        },
+        {
+          "authorization": "a04",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": null,
+          "category": null,
+          "check": null
+        },
+        {
+          "authorization": "a05",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "fulfilled",
+          "category": "tn",
+          "check": "f-1-5"
+        },
+        {
+          "authorization": "a06",
+          "service_group": "east",
+          "predicted": "review",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-1-6"
+        },
+        {
+          "authorization": "a07",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": "interruption",
+          "category": "tp",
+          "check": "f-1-7"
+        },
+        {
+          "authorization": "a08",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-1-8"
+        },
+        {
+          "authorization": "a09",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": null,
+          "category": null,
+          "check": null
+        },
+        {
+          "authorization": "a10",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "fulfilled",
+          "category": "tn",
+          "check": "f-1-10"
+        },
+        {
+          "authorization": "a11",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-1-11"
+        },
+        {
+          "authorization": "a12",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "fulfilled",
+          "category": "tn",
+          "check": "f-1-12"
+        },
+        {
+          "authorization": "a13",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-1-13"
+        },
+        {
+          "authorization": "a14",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": null,
+          "category": null,
+          "check": null
+        },
+        {
+          "authorization": "a15",
+          "service_group": "west",
+          "predicted": "review",
+          "outcome": "fulfilled",
+          "category": "tn",
+          "check": "f-1-15"
+        },
+        {
+          "authorization": "a16",
+          "service_group": "east",
+          "predicted": "review",
+          "outcome": "interruption",
+          "category": "fn",
+          "check": "f-1-16"
+        },
+        {
+          "authorization": "a17",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "fulfilled",
+          "category": "tn",
+          "check": "f-1-17"
+        },
+        {
+          "authorization": "a18",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-1-18"
+        },
+        {
+          "authorization": "a19",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": null,
+          "category": null,
+          "check": null
+        },
+        {
+          "authorization": "a20",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-1-20"
+        },
+        {
+          "authorization": "a21",
+          "service_group": "west",
+          "predicted": "review",
+          "outcome": "interruption",
+          "category": "fn",
+          "check": "f-1-21"
+        },
+        {
+          "authorization": "a22",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "fulfilled",
+          "category": "tn",
+          "check": "f-1-22"
+        },
+        {
+          "authorization": "a23",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-1-23"
+        },
+        {
+          "authorization": "a24",
+          "service_group": "east",
+          "predicted": "review",
+          "outcome": null,
+          "category": null,
+          "check": null
+        },
+        {
+          "authorization": "a25",
+          "service_group": "west",
+          "predicted": "review",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-1-25"
+        },
+        {
+          "authorization": "a26",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "interruption",
+          "category": "fn",
+          "check": "f-1-26"
+        },
+        {
+          "authorization": "a27",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "fulfilled",
+          "category": "tn",
+          "check": "f-1-27"
+        },
+        {
+          "authorization": "a28",
+          "service_group": "east",
+          "predicted": "review",
+          "outcome": "interruption",
+          "category": "fn",
+          "check": "f-1-28"
+        },
+        {
+          "authorization": "a29",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": null,
+          "category": null,
+          "check": null
+        },
+        {
+          "authorization": "a30",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-1-30"
+        },
+        {
+          "authorization": "a31",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "interruption",
+          "category": "fn",
+          "check": "f-1-31"
+        },
+        {
+          "authorization": "a32",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-1-32"
+        },
+        {
+          "authorization": "a33",
+          "service_group": "west",
+          "predicted": "review",
+          "outcome": "interruption",
+          "category": "fn",
+          "check": "f-1-33"
+        },
+        {
+          "authorization": "a34",
+          "service_group": "east",
+          "predicted": "review",
+          "outcome": null,
+          "category": null,
+          "check": null
+        },
+        {
+          "authorization": "a35",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-1-35"
+        },
+        {
+          "authorization": "a36",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "fulfilled",
+          "category": "tn",
+          "check": "f-1-36"
+        },
+        {
+          "authorization": "a37",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-1-37"
+        },
+        {
+          "authorization": "a38",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "interruption",
+          "category": "fn",
+          "check": "f-1-38"
+        },
+        {
+          "authorization": "a39",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": null,
+          "category": null,
+          "check": null
+        },
+        {
+          "authorization": "a40",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "interruption",
+          "category": "fn",
+          "check": "f-1-40"
+        },
+        {
+          "authorization": "a41",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "fulfilled",
+          "category": "tn",
+          "check": "f-1-41"
+        }
+      ]
+    },
+    {
+      "window": "h3",
+      "cutoff": "2026-06-29",
+      "lookahead": {
+        "start": "2026-06-29",
+        "stop": "2026-07-06"
+      },
+      "evidence_deadline": "2026-07-10",
+      "knowledge_cutoff": "2026-06-29",
+      "groups": {
+        "east": {
+          "tp": 2,
+          "fp": 3,
+          "fn": 2,
+          "tn": 3,
+          "unevaluable": 9,
+          "review_alerts": 4
+        },
+        "all": {
+          "tp": 7,
+          "fp": 7,
+          "fn": 2,
+          "tn": 4,
+          "unevaluable": 19,
+          "review_alerts": 4
+        },
+        "west": {
+          "tp": 5,
+          "fp": 4,
+          "fn": 0,
+          "tn": 1,
+          "unevaluable": 10,
+          "review_alerts": 0
+        }
+      },
+      "excluded_followups": [],
+      "records": [
+        {
+          "authorization": "a00",
+          "service_group": "east",
+          "predicted": "review",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-2-0"
+        },
+        {
+          "authorization": "a01",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": "interruption",
+          "category": "tp",
+          "check": "f-2-1"
+        },
+        {
+          "authorization": "a02",
+          "service_group": "east",
+          "predicted": "interruption",
+          "outcome": "fulfilled",
+          "category": "fp",
+          "check": "f-2-2"
+        },
+        {
+          "authorization": "a03",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": null,
+          "category": "unevaluable",
+          "check": null
+        },
+        {
+          "authorization": "a04",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "fulfilled",
+          "category": "tn",
+          "check": "f-2-4"
+        },
+        {
+          "authorization": "a05",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-2-5"
+        },
+        {
+          "authorization": "a06",
+          "service_group": "east",
+          "predicted": "interruption",
+          "outcome": "interruption",
+          "category": "tp",
+          "check": "f-2-6"
+        },
+        {
+          "authorization": "a07",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": "fulfilled",
+          "category": "fp",
+          "check": "f-2-7"
+        },
+        {
+          "authorization": "a08",
+          "service_group": "east",
+          "predicted": "review",
+          "outcome": null,
+          "category": null,
+          "check": null
+        },
+        {
+          "authorization": "a09",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": "fulfilled",
+          "category": "fp",
+          "check": "f-2-9"
+        },
+        {
+          "authorization": "a10",
+          "service_group": "east",
+          "predicted": "interruption",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-2-10"
+        },
+        {
+          "authorization": "a11",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": "interruption",
+          "category": "tp",
+          "check": "f-2-11"
+        },
+        {
+          "authorization": "a12",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-2-12"
+        },
+        {
+          "authorization": "a13",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": null,
+          "category": null,
+          "check": null
+        },
+        {
+          "authorization": "a14",
+          "service_group": "east",
+          "predicted": "interruption",
+          "outcome": "fulfilled",
+          "category": "fp",
+          "check": "f-2-14"
+        },
+        {
+          "authorization": "a15",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-2-15"
+        },
+        {
+          "authorization": "a16",
+          "service_group": "east",
+          "predicted": "review",
+          "outcome": "fulfilled",
+          "category": "tn",
+          "check": "f-2-16"
+        },
+        {
+          "authorization": "a17",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-2-17"
+        },
+        {
+          "authorization": "a18",
+          "service_group": "east",
+          "predicted": "interruption",
+          "outcome": null,
+          "category": "unevaluable",
+          "check": null
+        },
+        {
+          "authorization": "a19",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": "fulfilled",
+          "category": "fp",
+          "check": "f-2-19"
+        },
+        {
+          "authorization": "a20",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "interruption",
+          "category": "fn",
+          "check": "f-2-20"
+        },
+        {
+          "authorization": "a21",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": "fulfilled",
+          "category": "fp",
+          "check": "f-2-21"
+        },
+        {
+          "authorization": "a22",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-2-22"
+        },
+        {
+          "authorization": "a23",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": null,
+          "category": "unevaluable",
+          "check": null
+        },
+        {
+          "authorization": "a24",
+          "service_group": "east",
+          "predicted": "review",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-2-24"
+        },
+        {
+          "authorization": "a25",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": "interruption",
+          "category": "tp",
+          "check": "f-2-25"
+        },
+        {
+          "authorization": "a26",
+          "service_group": "east",
+          "predicted": "interruption",
+          "outcome": "fulfilled",
+          "category": "fp",
+          "check": "f-2-26"
+        },
+        {
+          "authorization": "a27",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-2-27"
+        },
+        {
+          "authorization": "a28",
+          "service_group": "east",
+          "predicted": "interruption",
+          "outcome": null,
+          "category": "unevaluable",
+          "check": null
+        },
+        {
+          "authorization": "a29",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-2-29"
+        },
+        {
+          "authorization": "a30",
+          "service_group": "east",
+          "predicted": "interruption",
+          "outcome": "interruption",
+          "category": "tp",
+          "check": "f-2-30"
+        },
+        {
+          "authorization": "a31",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "fulfilled",
+          "category": "tn",
+          "check": "f-2-31"
+        },
+        {
+          "authorization": "a32",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "interruption",
+          "category": "fn",
+          "check": "f-2-32"
+        },
+        {
+          "authorization": "a33",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": null,
+          "category": "unevaluable",
+          "check": null
+        },
+        {
+          "authorization": "a34",
+          "service_group": "east",
+          "predicted": "interruption",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-2-34"
+        },
+        {
+          "authorization": "a35",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": "interruption",
+          "category": "tp",
+          "check": "f-2-35"
+        },
+        {
+          "authorization": "a36",
+          "service_group": "east",
+          "predicted": "interruption",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-2-36"
+        },
+        {
+          "authorization": "a37",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": "interruption",
+          "category": "tp",
+          "check": "f-2-37"
+        },
+        {
+          "authorization": "a38",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": null,
+          "category": null,
+          "check": null
+        },
+        {
+          "authorization": "a39",
+          "service_group": "west",
+          "predicted": "interruption",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-2-39"
+        },
+        {
+          "authorization": "a40",
+          "service_group": "east",
+          "predicted": "none",
+          "outcome": "fulfilled",
+          "category": "tn",
+          "check": "f-2-40"
+        },
+        {
+          "authorization": "a41",
+          "service_group": "west",
+          "predicted": "none",
+          "outcome": "unresolved",
+          "category": "unevaluable",
+          "check": "f-2-41"
+        }
+      ]
+    }
+  ]
+}
